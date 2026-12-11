@@ -8,21 +8,31 @@
  
 ---
  
-## 🌸 About Me
+## 🌸 About Me 🌸
 
-Assalamu alaikum! 👋 I'm **Muna Ali Izaaq**, a girl with a love for creativity and a growing passion for technology. 💜
+<div align="center">
 
-- 📍 **Location:** Shibis, Mogadishu, Somalia
-- 🎓 **University:** Salaam University
-- 💻 **Study:** Information Technology *(final year)*
-- 🎨 **Experience:** Design
-- ✅ **Learned:** HTML
-- 🌱 **Next:** CSS & JavaScript
-- 🩺 **Interest:** Nursing
+<h3>Assalamu alaikum! 👋 I'm Muna Ali Izaaq 💜</h3>
+<p>✨ A girl with a love for creativity and a growing passion for technology ✨</p>
 
-> ✨ *Step by step, I'm turning my ideas into websites.*
- 
-## ✨ What I Do
+<img src="https://img.shields.io/badge/📍_Location-Shibis,_Mogadishu-ff6fb5?style=for-the-badge" alt="Location: Shibis, Mogadishu" />
+<img src="https://img.shields.io/badge/🎓_University-Salaam_University-a35cf0?style=for-the-badge" alt="University: Salaam University" />
+<br/>
+<img src="https://img.shields.io/badge/💻_Study-IT_(Final_Year)-5b8def?style=for-the-badge" alt="Study: IT, final year" />
+<img src="https://img.shields.io/badge/🎨_Experience-Design-ff8a65?style=for-the-badge" alt="Experience: Design" />
+<br/>
+<img src="https://img.shields.io/badge/✅_Learned-HTML-2fbf71?style=for-the-badge" alt="Learned: HTML" />
+<img src="https://img.shields.io/badge/🌱_Next-CSS_%26_JavaScript-f5b301?style=for-the-badge" alt="Next: CSS and JavaScript" />
+<br/>
+<img src="https://img.shields.io/badge/🩺_Interest-Nursing-e5486d?style=for-the-badge" alt="Interest: Nursing" />
+
+<h3>🦋 🌷 💻 🎨 🌷 🦋</h3>
+
+</div>
+
+ <p align="center">✨ *Step by step, I'm turning my ideas into websites.*</p> 
+
+<p align="center" width="280"> ## ✨ What I Do </p>
  
 <table align="center">
   <tr>
@@ -34,10 +44,7 @@ Assalamu alaikum! 👋 I'm **Muna Ali Izaaq**, a girl with a love for creativity
       <h3>💻 Web Development</h3>
       Learning and building<br/>step by step
     </td>
-    <td align="center" width="260">
-      <h3>🎓 IT</h3>
-      Final-year student at<br/>Salaam University
-    </td>
+    
   </tr>
 </table>
  
