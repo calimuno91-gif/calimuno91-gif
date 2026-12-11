@@ -9,18 +9,18 @@
 ---
  
 ## 🌸 About Me
- 
-```javascript
-const muna = {
-  name: "Muna Ali Izaaq",
-  location: "Shibis, Mogadishu, Somalia",
-  university: "Salaam University",
-  study: "Information Technology (final year)",
-  experience: ["Design"],
-  learning: ["Web Development"],
-  interests: ["Nursing"],
-};
-```
+
+Assalamu alaikum! 👋 I'm **Muna Ali Izaaq**, a girl with a love for creativity and a growing passion for technology. 💜
+
+- 📍 **Location:** Shibis, Mogadishu, Somalia
+- 🎓 **University:** Salaam University
+- 💻 **Study:** Information Technology *(final year)*
+- 🎨 **Experience:** Design
+- ✅ **Learned:** HTML
+- 🌱 **Next:** CSS & JavaScript
+- 🩺 **Interest:** Nursing
+
+> ✨ *Step by step, I'm turning my ideas into websites.*
  
 ## ✨ What I Do
  
